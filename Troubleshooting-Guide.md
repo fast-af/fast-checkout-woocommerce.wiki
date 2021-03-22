@@ -1,0 +1,1 @@
+Fast Checkout not working as expected? Use this guide to troubleshoot your problem and find the best solution.
